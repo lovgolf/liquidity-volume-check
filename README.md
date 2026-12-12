@@ -2,6 +2,8 @@
 
 # liquidity-volume-check
 
+[![tests](https://github.com/lovgolf/liquidity-volume-check/actions/workflows/tests.yml/badge.svg?branch=main)](https://github.com/lovgolf/liquidity-volume-check/actions/workflows/tests.yml) ![license: MIT](https://img.shields.io/badge/license-MIT-blue.svg)
+
 A pool with $20k of liquidity and $5M of daily volume is not a crowd of buyers. It is usually the same money going
 round and round (wash trading) or bots. This tool pulls **liquidity** and **24h volume** for a token's pairs from
 [DexScreener's free API](https://docs.dexscreener.com/api/reference) and flags:
